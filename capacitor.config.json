@@ -1,0 +1,6 @@
+{
+  "appId": "com.sawqa.game",
+  "appName": "سوقة عالسوري",
+  "webDir": "www",
+  "android": { "allowMixedContent": true }
+}
